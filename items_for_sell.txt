@@ -1,0 +1,3 @@
+bycicle of trump -9000 
+ship- 40,000 
+elicopter-200
